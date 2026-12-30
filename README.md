@@ -4,6 +4,7 @@ Patches for Game Boy Advance games, made for [GBA DS](https://github.com/kyannon
 
 | Game | Patch | Works on |
 |---|---|---|
+| Madden NFL 2005 | [2027 Edition v1.0](updates/madden-nfl-2005): the teams, players and logos of the 2026 season | the USA game (CRC32 `0B79A67B`) |
 | Taxi 3 | [English translation v1.0](translations/taxi-3) | the French game (CRC32 `2D2B0C11`) |
 
 ## How to use a patch
@@ -13,7 +14,7 @@ Patches for Game Boy Advance games, made for [GBA DS](https://github.com/kyannon
 
 ## How to add a patch
 
-1. Make a folder for it: the kind of patch, then the game, such as `translations/taxi-3`.
+1. Make a folder for it: the kind of patch, then the game, such as `translations/taxi-3` or `updates/madden-nfl-2005`.
 2. Put in the patch file (`.ips`, `.ups`, `.bps` or `.xdelta`) and a `README.md` that says what it does and who made it.
 3. Add a `patch.json` beside it:
 
