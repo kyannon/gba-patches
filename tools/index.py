@@ -11,6 +11,8 @@ A patch.json is in the patch's own folder, two levels down
     name   what GBA DS calls the patch: "English translation v1.0"
     file   the patch file, in the same folder (.ips, .ups, .bps, .xdelta)
     crc32  the CRC32 of every ROM that the patch works on, before patching
+    ratio  (GBA DS widescreen patches only) the screen shape it's for: "16:9".
+           It must match the marker inside the patch
 """
 import glob
 import hashlib
@@ -23,8 +25,20 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KINDS = (".ips", ".ups", ".bps", ".xdelta", ".vcdiff")
 MAX_CRCS = 8  # as many as GBA DS reads for one patch
 HEADER = """# GBA DS patches (github.com/kyannon/gba-patches): made by tools/index.py, don't edit.
-# code<TAB>name<TAB>file<TAB>size<TAB>SHA-256<TAB>the ROMs it works on (CRC32s before patching, comma-separated)
+# code<TAB>name<TAB>file<TAB>size<TAB>SHA-256<TAB>the ROMs it works on (CRC32s before patching, comma-separated)[<TAB>a widescreen patch's screen shape]
 """
+MARKER = b"GBADS-WIDESCREEN"  # then a version (1) and the shape's two numbers (gba-ds, docs/WIDESCREEN.md)
+
+
+def marker_ratio(body):
+    """The screen shape in a GBA DS widescreen patch, "16:9", or None."""
+    at = body.find(MARKER)
+    while at >= 0:
+        b = body[at + len(MARKER):at + len(MARKER) + 3]
+        if len(b) == 3 and b[0] == 1 and b[1] and b[2]:
+            return "%d:%d" % (b[1], b[2])
+        at = body.find(MARKER, at + 1)
+    return None
 
 
 def rows(path):
@@ -52,8 +66,12 @@ def rows(path):
              "crc32 must be a list of 1 to %d checksums of 8 digits" % MAX_CRCS)
         with open(full, "rb") as f:
             body = f.read()
+        ratio, marked = p.get("ratio"), marker_ratio(body)
+        need(ratio == marked, "%s: %s" % (p["file"],
+             'it is a widescreen patch, so it needs "ratio": "%s"' % marked if marked else
+             '"ratio" is only for a widescreen patch, and no marker was found in it (a UPS hides the marker: use IPS or BPS)'))
         yield "\t".join([p["code"], p["name"], os.path.relpath(full, ROOT).replace(os.sep, "/"), str(len(body)),
-                         hashlib.sha256(body).hexdigest(), ",".join(c.lower() for c in crcs)])
+                         hashlib.sha256(body).hexdigest(), ",".join(c.lower() for c in crcs)] + ([ratio] if ratio else []))
 
 
 def main():
