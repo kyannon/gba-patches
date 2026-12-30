@@ -1,0 +1,7 @@
+# the checksums are of the exact bytes
+*.ips binary
+*.ups binary
+*.bps binary
+*.xdelta binary
+*.vcdiff binary
+index.txt text eol=lf
