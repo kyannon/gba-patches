@@ -7,13 +7,14 @@ Patches for Game Boy Advance games, made for [GBA DS](https://github.com/kyannon
 | Gunstar Super Heroes (Gunstar Future Heroes in Europe) | [Full screen v1.1](fullscreen/gunstar-super-heroes): the picture fills the whole screen during play. The health bar is on GBA DS's second screen | the USA, Europe and Japan games (CRC32 `7CD86B02`, `8C541D13`, `6D4307F7`) |
 | Madden NFL 2005 | [2027 Edition v1.0](updates/madden-nfl-2005): the teams, players and logos of the 2026 season | the USA game (CRC32 `0B79A67B`) |
 | Taxi 3 | [English translation v1.0](translations/taxi-3) | the French game (CRC32 `2D2B0C11`) |
+| Yoshi Topsy-Turvy (Yoshi's Universal Gravitation in Europe) | [Full screen v1.0](fullscreen/yoshi-topsy-turvy): each level fills the whole screen. The pink bar is on GBA DS's second screen | the USA, Europe and Japan games (CRC32 `E64C265C`, `05F4D0AA`, `31594B7A`) |
 | GBA DS Widescreen Test | [Widescreen 16:9, 16:10 and 4:3](widescreen/gba-ds-widescreen-test): for trying widescreen patches | GBA DS's own test ROM (CRC32 `84079440`) |
 
 ## How to use a patch
 
 - **In GBA DS 2.0 or later:** GBA DS checks this list by itself. When there is a patch for your copy of a game, **Patches** says "Patch available!" in the game's options and in the pause menu. Open **Patches** and choose the download.
 - **Widescreen patches work only in GBA DS.** They show more of the game, at the shape of your screen. GBA DS offers one, with "Patch available!", only when it matches the shape of one of your screens.
-- **Full screen patches are made for GBA DS too.** They take the health bar or score off the game's picture, and GBA DS shows it on the second screen. Other emulators don't show it.
+- **Full screen patches are made for GBA DS too.** They take the health bar or score off the game's picture, and GBA DS shows it on the second screen. Other emulators don't show it, or still show it over the picture: each patch's page says which.
 - **In other emulators, or on a flash cartridge:** download the patch file from its folder and apply it to a copy of your ROM. Each patch's page says how.
 
 ## How to add a patch
