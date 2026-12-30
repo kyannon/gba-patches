@@ -40,7 +40,8 @@ GBA DS offers the patch by itself when your ROM is one of the three above.
 
 1. Start the game and open the pause menu. **Patches** says "Patch available!"
 2. Open **Patches** and choose **Download full screen patch v1.0**. GBA DS downloads it and switches it on.
-3. Close the page and choose **Restart now**.
+3. To carry on from your saved game, switch **Separate battery save** off on the same page. If you leave it on, the patched game starts with a new save. Your old save stays as it is.
+4. Close the page and choose **Restart now**.
 
 GBA DS applies the patch each time the game starts. Your ROM file stays as it is. To play without the patch, switch it off in **Patches**.
 
