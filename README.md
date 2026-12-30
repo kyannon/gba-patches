@@ -4,7 +4,7 @@ Patches for Game Boy Advance games, made for [GBA DS](https://github.com/kyannon
 
 | Game | Patch | Works on |
 |---|---|---|
-| Gunstar Super Heroes (Gunstar Future Heroes in Europe) | [Full screen v1.0](fullscreen/gunstar-super-heroes): the picture fills the whole screen during play. The health bar is on GBA DS's second screen | the USA, Europe and Japan games (CRC32 `7CD86B02`, `8C541D13`, `6D4307F7`) |
+| Gunstar Super Heroes (Gunstar Future Heroes in Europe) | [Full screen v1.1](fullscreen/gunstar-super-heroes): the picture fills the whole screen during play. The health bar is on GBA DS's second screen | the USA, Europe and Japan games (CRC32 `7CD86B02`, `8C541D13`, `6D4307F7`) |
 | Madden NFL 2005 | [2027 Edition v1.0](updates/madden-nfl-2005): the teams, players and logos of the 2026 season | the USA game (CRC32 `0B79A67B`) |
 | Taxi 3 | [English translation v1.0](translations/taxi-3) | the French game (CRC32 `2D2B0C11`) |
 | GBA DS Widescreen Test | [Widescreen 16:9, 16:10 and 4:3](widescreen/gba-ds-widescreen-test): for trying widescreen patches | GBA DS's own test ROM (CRC32 `84079440`) |

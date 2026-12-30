@@ -5,9 +5,9 @@ This patch lets the game's picture fill the whole screen during play. It is for 
 Without the patch, the top 15 lines of the screen belong to the health bar, score and weapon icons. The game never finished the picture behind them. GBA DS moves the health bar to the second screen, so it has to cover those lines with a black strip. This patch draws the missing part of the picture, and GBA DS then leaves the strip out.
 
 - **Patches:**
-  - `Gunstar Super Heroes (USA) (Full screen) v1.0.ips`
-  - `Gunstar Future Heroes (Europe) (Full screen) v1.0.ips`
-  - `Gunstar Super Heroes (Japan) (Full screen) v1.0.ips`
+  - `Gunstar Super Heroes (USA) (Full screen) v1.1.ips`
+  - `Gunstar Future Heroes (Europe) (Full screen) v1.1.ips`
+  - `Gunstar Super Heroes (Japan) (Full screen) v1.1.ips`
 - **Date:** December 30, 2026
 
 The patches do not include the game. You need your own copy.
@@ -32,14 +32,14 @@ The patch works only on an original ROM. Don't use it on a ROM that is already p
 | CRC32 | `7CD86B02` | `8C541D13` | `6D4307F7` |
 | MD5 | `A5B75829DEBC9262B08076A94C8473EB` | `5A3DB0C384D089BDA397E395DF4270F8` | `ED09ECF8C9D1AE485CF3C12CF2184756` |
 | SHA-1 | `5F3CE44716754BF0423AEDDE7CB1693CEA328A0D` | `F30AB501B09026AE045FAF8573220D4F9C113376` | `6894ED29AF5A1603C72E3B55047A5C9F5D5DDB6B` |
-| CRC32 after patching | `CF7FB159` | `2032F71E` | `74EF2AD3` |
+| CRC32 after patching | `C7E294E9` | `40756768` | `7EEBDAFB` |
 
 ### In GBA DS
 
 GBA DS offers the patch by itself when your ROM is one of the three above.
 
 1. Start the game and open the pause menu. **Patches** says "Patch available!"
-2. Open **Patches** and choose **Download full screen patch v1.0**. GBA DS downloads it and switches it on.
+2. Open **Patches** and choose **Download full screen patch v1.1**. GBA DS downloads it and switches it on.
 3. To carry on from your saved game, switch **Separate battery save** off on the same page. If you leave it on, the patched game starts with a new save. Your old save stays as it is.
 4. Close the page and choose **Restart now**.
 
@@ -56,7 +56,7 @@ Apply the patch to a copy of your ROM with a program that reads `.ips` files, su
 - The scene fills all 160 lines of the screen in every stage, boss fight and board room.
 - Backgrounds that tilt, spin, ripple or flash do so right up to the top edge.
 - Characters, bosses, bullets and explosions show right up to the top edge. The original game removes them once they are behind the health bar.
-- Where a room's picture stops short of the top, its last row carries on upward. This happens in the stage 1 factory and hall, the stage 3 train tunnel, and five rooms of the stage 4 board: the watch tower, steam room, turret room, hot spring and junk town. In the stage 1 hall, the poles and wires that hold the lift go on up too.
+- Where a room's picture stops short of the top, its last row carries on upward. This happens in the stage 1 factory, its secret rooms and the hall, the stage 3 train tunnel, and five rooms of the stage 4 board: the watch tower, steam room, turret room, hot spring and junk town. In the stage 1 hall, the poles and wires that hold the lift go on up too.
 - The large carrier in the Moon 2 helicopter stage was drawn with a flat top, which the health bar hid. Its hull now goes on past the top edge.
 - In the Moon 1 jungle, the clouds drift at their own speed at every height.
 
@@ -77,6 +77,7 @@ Everything below was done in an emulator (mGBA, the one inside GBA DS). It has n
 - **USA, the top lines:** two programs searched every frame of that run. One finds things that show for only one to three frames. The other finds background pieces that show in the top lines and nowhere else. The places they found were looked at, and the wrong ones fixed.
 - **USA, below the top lines:** 553 moments were compared with the original. The picture is the same, except for the see-through effects in "Known issues", two lines in scenes that turn, and a few effects that are a frame earlier or later.
 - **USA, what the run skips:** the story scenes between stages, the ending, the game over screen, a start as Red and the other board rooms were watched.
+- **USA, secret rooms:** a recorded session on an Anbernic RG DS Plus went through the ones in stage 1. Secret rooms in other stages, if the recorded run skips them, have not been looked at.
 - **Europe and Japan:** every stage was started and played for about a minute with random buttons. In each version, 84 moments were compared with the original, with the same result as for the USA. Neither version has been played from start to finish.
 
 If something looks wrong, please [open an issue](https://github.com/kyannon/gba-ds/issues) with a screenshot.
@@ -91,7 +92,7 @@ The game changes the display settings partway down the screen. Lines 0 to 13 use
 - **Effects that change on each line.** The game's tables for these start at line 16. The patch works out the lines above by continuing the first lines of each table upward.
 - **Strips that move at their own speed.** The game leaves out strips that end above line 16. The patch keeps them and changes from one to the next at the right line.
 - **Scrolling maps.** In some layers the game loads new tiles only from the row below the health bar. The patch loads two more rows above.
-- **Room for the code.** The code is 6,464 bytes at `0x7C0000` in the ROM, which is empty in all three versions. It uses memory from `0x0203F800` to `0x0203FFF0`, which the game never uses.
+- **Room for the code.** The code is 6,736 bytes at `0x7C0000` in the ROM, which is empty in all three versions. It uses memory from `0x0203F800` to `0x0203FFF0`, which the game never uses.
 - **The health bar's data stays in memory.** GBA DS can still draw it on the second screen. Its layer setting is at `0x030062BC` (Japan: `0x03005F3C`), and its sprites are in the list at `0x020277D0`.
 - **A marker for GBA DS.** 32 bytes in the patch say that the picture is whole and where the health bar is in memory. GBA DS looks for them. The layout is at the top of [`source/fullscreen.c`](source/fullscreen.c).
 
@@ -99,6 +100,7 @@ The source is in [`source/`](source). To build a patch from your own ROM, run `p
 
 ## Versions
 
+- **1.1 (December 30, 2026):** fixes two places in stage 1. The secret rooms had a white strip above the ceiling, and the sky above a corridor in the hall had a black square in it.
 - **1.0 (December 30, 2026):** first version.
 
 ## Credits

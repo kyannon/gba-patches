@@ -189,12 +189,27 @@ static void hall(u32 v, u32 up) {
 	}
 }
 
+/* Stage 1's hall: the city behind it (BG2) is 30 tiles wide in a map of 32, so its sky has two black columns in it. The
+ * sky goes on across them, in the rows the HUD had */
+static void city(u32 v) {
+	for (u32 r = v >> 3, n = 3; n; --n, ++r) {
+		volatile u16* m = (volatile u16*) (0x0600F000 + (r & 31) * 64);
+		if (m[30] == 0x01C0) m[30] = m[29];
+		if (m[31] == 0x01C0) m[31] = m[0];
+	}
+}
+
 static void rooms(u32 p, bool free) {
 	u32 c = V32(A_CNT), d = V32(A_CNT + 4);
-	/* stage 1's factory: the ceiling (BG1 and BG2) */
-	if (c == 0x1C009802 && (d | 0x80000000) == 0x9E011D01) free ? ends(0x04000016, p + 6, 3, 328) : (void) 0;
+	/* stage 1's factory: the ceiling (BG1 and BG2); and its secret rooms', at the top of the map, where the rows over it
+	 * were never filled */
+	if (c == 0x1C009802 && (d | 0x80000000) == 0x9E011D01) {
+		if (free) ends(0x04000016, p + 6, 3, 328);
+		if (free && !V32(0x0600E7C0)) ends(0x04000016, p + 6, 3, 512);
+	}
 	/* its arena: the beam that comes down over it (BG3) */
 	else if (c == 0x1C011B08 && d == 0x1F001E03) {
+		city(V16(p + 10));
 		if (free) ends(0x0400001E, p + 14, 1, 504);
 		if ((V16(p + 14) & 0x1FF) >= 496) hall(V16(p + 6) & 0x1FF, V16(p + 14) & 0x1FF);
 		/* and the hall beside it: nothing over its ceiling (BG1, its rows 9 to 11), so the sky and its missing piece showed */
