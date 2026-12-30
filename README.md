@@ -11,7 +11,7 @@ Patches for Game Boy Advance games, made for [GBA DS](https://github.com/kyannon
 ## How to use a patch
 
 - **In GBA DS 2.0 or later:** GBA DS checks this list by itself. When there is a patch for your copy of a game, **Patches** says "Patch available!" in the game's options and in the pause menu. Open **Patches** and choose the download.
-- **Widescreen patches work only in GBA DS.** They show more of the game, at the shape of your screen. GBA DS offers one on the **Patches** page only when it matches your screen's shape. "Patch available!" doesn't show for them.
+- **Widescreen patches work only in GBA DS.** They show more of the game, at the shape of your screen. GBA DS offers one, with "Patch available!", only when it matches the shape of one of your screens.
 - **In other emulators, or on a flash cartridge:** download the patch file from its folder and apply it to a copy of your ROM. Each patch's page says how.
 
 ## How to add a patch
