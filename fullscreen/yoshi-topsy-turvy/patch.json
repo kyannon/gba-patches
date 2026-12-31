@@ -1,0 +1,26 @@
+[
+  {
+    "code": "KYGE",
+    "name": "full screen patch v1.0",
+    "file": "Yoshi Topsy-Turvy (USA) (Full screen) v1.0.ips",
+    "crc32": [
+      "E64C265C"
+    ]
+  },
+  {
+    "code": "KYGP",
+    "name": "full screen patch v1.0",
+    "file": "Yoshis Universal Gravitation (Europe) (Full screen) v1.0.ips",
+    "crc32": [
+      "05F4D0AA"
+    ]
+  },
+  {
+    "code": "KYGJ",
+    "name": "full screen patch v1.0",
+    "file": "Yoshi no Banyuuinryoku (Japan) (Full screen) v1.0.ips",
+    "crc32": [
+      "31594B7A"
+    ]
+  }
+]

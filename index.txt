@@ -6,6 +6,9 @@ BGXJ	full screen patch v1.1	fullscreen/gunstar-super-heroes/Gunstar Super Heroes
 AKLE	full screen patch v1.0	fullscreen/klonoa-empire-of-dreams/Klonoa - Empire of Dreams (USA) (Full screen) v1.0.ips	29293	c8d1c56f4a82dda314da2877d197266ed95b2a5e984dda8b2486de3aa3ab41b1	f74e1036
 AKLP	full screen patch v1.0	fullscreen/klonoa-empire-of-dreams/Klonoa - Empire of Dreams (Europe) (Full screen) v1.0.ips	29293	c8d1c56f4a82dda314da2877d197266ed95b2a5e984dda8b2486de3aa3ab41b1	69492530
 AKLJ	full screen patch v1.0	fullscreen/klonoa-empire-of-dreams/Kaze no Klonoa - Yumemiru Teikoku (Japan) (Full screen) v1.0.ips	29293	a3563171258e8b3c02678875f29cd9784edc490fbc04e2d66396b08ae915c54a	b51d97de
+KYGE	full screen patch v1.0	fullscreen/yoshi-topsy-turvy/Yoshi Topsy-Turvy (USA) (Full screen) v1.0.ips	379211	753127d425036b766a403923d7613c63bff3a57fd49e5da1f268376b4c3e401a	e64c265c
+KYGP	full screen patch v1.0	fullscreen/yoshi-topsy-turvy/Yoshis Universal Gravitation (Europe) (Full screen) v1.0.ips	379401	4b524ff4866abde2a7ba0a9dcc6c3cea17a953209d84268e23949c9de03b23a4	05f4d0aa
+KYGJ	full screen patch v1.0	fullscreen/yoshi-topsy-turvy/Yoshi no Banyuuinryoku (Japan) (Full screen) v1.0.ips	379207	f4f1442dc60d2db9ce06a1f8230ee4cbe2001f7a3494cd21929eeabebae6b4ba	31594b7a
 AXQF	English translation v1.0	translations/taxi-3/Taxi 3 (English) v1.0.ips	40039	a03aeb104bcda5affe7999438313f255abbccae3810751bacf989a960f2d78ad	2d2b0c11
 BMFE	2027 Edition v1.0	updates/madden-nfl-2005/Madden NFL 2005 - 2027 Edition v1.0.ips	534265	dda0691b6f88af5afd00e6b47324470fcfc08cf557bcb6d848c26bf6d281608c	0b79a67b
 ZWSE	widescreen 16:9	widescreen/gba-ds-widescreen-test/GBA DS Widescreen Test (16-9).ips	45	602a7db1642f1227849acb7dee9a2fe73076447491aee8eaf5c95b783586b0e0	84079440	16:9
