@@ -1,0 +1,26 @@
+[
+  {
+    "code": "AKLE",
+    "name": "full screen patch v1.0",
+    "file": "Klonoa - Empire of Dreams (USA) (Full screen) v1.0.ips",
+    "crc32": [
+      "F74E1036"
+    ]
+  },
+  {
+    "code": "AKLP",
+    "name": "full screen patch v1.0",
+    "file": "Klonoa - Empire of Dreams (Europe) (Full screen) v1.0.ips",
+    "crc32": [
+      "69492530"
+    ]
+  },
+  {
+    "code": "AKLJ",
+    "name": "full screen patch v1.0",
+    "file": "Kaze no Klonoa - Yumemiru Teikoku (Japan) (Full screen) v1.0.ips",
+    "crc32": [
+      "B51D97DE"
+    ]
+  }
+]
