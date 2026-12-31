@@ -60,7 +60,7 @@ The menus, story and controls are unchanged, and so is where Yoshi can stand and
 
 ## How it was tested
 
-Everything below was done in an emulator (mGBA, the one inside GBA DS). It has not been tried on a real Game Boy Advance.
+It was tried in GBA DS on an Anbernic RG DS Plus. Everything below was done in an emulator (mGBA, the one inside GBA DS). It has not been tried on a real Game Boy Advance.
 
 - **All three versions:** every map in the patched ROM was unpacked again and compared with the drawings.
 - **USA:** all 204 pages of the game were started, and the bottom of each one was looked at. The layers matched the drawings.

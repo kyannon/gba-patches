@@ -3,6 +3,9 @@
 BHGE	full screen patch v1.1	fullscreen/gunstar-super-heroes/Gunstar Super Heroes (USA) (Full screen) v1.1.ips	6855	36411a5b47309968de36dfaee4af8ba3f694ee7031fcfed8aed7475c0b58c461	7cd86b02
 BHGP	full screen patch v1.1	fullscreen/gunstar-super-heroes/Gunstar Future Heroes (Europe) (Full screen) v1.1.ips	6855	8c738d160dd137c535485bb5b0ad17789ff1f5fa00d6a05f765505a7846821f2	8c541d13
 BGXJ	full screen patch v1.1	fullscreen/gunstar-super-heroes/Gunstar Super Heroes (Japan) (Full screen) v1.1.ips	6848	c7410dbc6316b8b637e22f2da87d5159bcaa89a0006078088d6bbd73c307cff9	6d4307f7
+AKLE	full screen patch v1.0	fullscreen/klonoa-empire-of-dreams/Klonoa - Empire of Dreams (USA) (Full screen) v1.0.ips	29293	c8d1c56f4a82dda314da2877d197266ed95b2a5e984dda8b2486de3aa3ab41b1	f74e1036
+AKLP	full screen patch v1.0	fullscreen/klonoa-empire-of-dreams/Klonoa - Empire of Dreams (Europe) (Full screen) v1.0.ips	29293	c8d1c56f4a82dda314da2877d197266ed95b2a5e984dda8b2486de3aa3ab41b1	69492530
+AKLJ	full screen patch v1.0	fullscreen/klonoa-empire-of-dreams/Kaze no Klonoa - Yumemiru Teikoku (Japan) (Full screen) v1.0.ips	29293	a3563171258e8b3c02678875f29cd9784edc490fbc04e2d66396b08ae915c54a	b51d97de
 KYGE	full screen patch v1.0	fullscreen/yoshi-topsy-turvy/Yoshi Topsy-Turvy (USA) (Full screen) v1.0.ips	379211	753127d425036b766a403923d7613c63bff3a57fd49e5da1f268376b4c3e401a	e64c265c
 KYGP	full screen patch v1.0	fullscreen/yoshi-topsy-turvy/Yoshis Universal Gravitation (Europe) (Full screen) v1.0.ips	379401	4b524ff4866abde2a7ba0a9dcc6c3cea17a953209d84268e23949c9de03b23a4	05f4d0aa
 KYGJ	full screen patch v1.0	fullscreen/yoshi-topsy-turvy/Yoshi no Banyuuinryoku (Japan) (Full screen) v1.0.ips	379207	f4f1442dc60d2db9ce06a1f8230ee4cbe2001f7a3494cd21929eeabebae6b4ba	31594b7a
