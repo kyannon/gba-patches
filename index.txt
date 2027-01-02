@@ -3,6 +3,9 @@
 BHGE	full screen patch v1.1	fullscreen/gunstar-super-heroes/Gunstar Super Heroes (USA) (Full screen) v1.1.ips	6855	36411a5b47309968de36dfaee4af8ba3f694ee7031fcfed8aed7475c0b58c461	7cd86b02
 BHGP	full screen patch v1.1	fullscreen/gunstar-super-heroes/Gunstar Future Heroes (Europe) (Full screen) v1.1.ips	6855	8c738d160dd137c535485bb5b0ad17789ff1f5fa00d6a05f765505a7846821f2	8c541d13
 BGXJ	full screen patch v1.1	fullscreen/gunstar-super-heroes/Gunstar Super Heroes (Japan) (Full screen) v1.1.ips	6848	c7410dbc6316b8b637e22f2da87d5159bcaa89a0006078088d6bbd73c307cff9	6d4307f7
+AN6E	full screen patch v1.0	fullscreen/klonoa-2/Klonoa 2 - Dream Champ Tournament (USA) (Full screen) v1.0.ips	31827	6879920b0c068ae4cb5d8a7a3e53d03c269eb1a32ddb2b43b92e588f8d73ce14	8bd23a7f
+AN6E	full screen patch v1.0	fullscreen/klonoa-2/Klonoa 2 - Dream Champ Tournament (USA) (Virtual Console) (Full screen) v1.0.ips	31827	aaf43dcef7b790db21587e023184408cd9b8b9d2de44b2442525494ab40db473	766c7f9a
+AN6J	full screen patch v1.0	fullscreen/klonoa-2/Kaze no Klonoa G2 - Dream Champ Tournament (Japan) (Full screen) v1.0.ips	31827	d56ff52c4f5054cdc42ce0a243395544ec532de8b1e7e2c7ac8f5b74799f1d2e	8d98dc2c
 AKLE	full screen patch v1.0	fullscreen/klonoa-empire-of-dreams/Klonoa - Empire of Dreams (USA) (Full screen) v1.0.ips	29293	c8d1c56f4a82dda314da2877d197266ed95b2a5e984dda8b2486de3aa3ab41b1	f74e1036
 AKLP	full screen patch v1.0	fullscreen/klonoa-empire-of-dreams/Klonoa - Empire of Dreams (Europe) (Full screen) v1.0.ips	29293	c8d1c56f4a82dda314da2877d197266ed95b2a5e984dda8b2486de3aa3ab41b1	69492530
 AKLJ	full screen patch v1.0	fullscreen/klonoa-empire-of-dreams/Kaze no Klonoa - Yumemiru Teikoku (Japan) (Full screen) v1.0.ips	29293	a3563171258e8b3c02678875f29cd9784edc490fbc04e2d66396b08ae915c54a	b51d97de

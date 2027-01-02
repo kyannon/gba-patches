@@ -5,6 +5,7 @@ Patches for Game Boy Advance games, made for [GBA DS](https://github.com/kyannon
 | Game | Patch | Works on |
 |---|---|---|
 | Gunstar Super Heroes (Gunstar Future Heroes in Europe) | [Full screen v1.1](fullscreen/gunstar-super-heroes): the picture fills the whole screen during play. The health bar is on GBA DS's second screen | the USA, Europe and Japan games (CRC32 `7CD86B02`, `8C541D13`, `6D4307F7`) |
+| Klonoa 2: Dream Champ Tournament (Kaze no Klonoa G2 in Japan) | [Full screen v1.0](fullscreen/klonoa-2): each vision fills the whole screen. Your hearts, sun stone, stars, gems, and lives are on GBA DS's second screen | the USA, USA Virtual Console, and Japan games (CRC32 `8BD23A7F`, `766C7F9A`, `8D98DC2C`) |
 | Klonoa: Empire of Dreams (Kaze no Klonoa: Yumemiru Teikoku in Japan) | [Full screen v1.0](fullscreen/klonoa-empire-of-dreams): each level fills the whole screen. Your health, lives, keys, stars, and gems are on GBA DS's second screen | the USA, Europe and Japan games (CRC32 `F74E1036`, `69492530`, `B51D97DE`) |
 | Madden NFL 2005 | [2027 Edition v1.0](updates/madden-nfl-2005): the teams, players and logos of the 2026 season | the USA game (CRC32 `0B79A67B`) |
 | Taxi 3 | [English translation v1.0](translations/taxi-3) | the French game (CRC32 `2D2B0C11`) |

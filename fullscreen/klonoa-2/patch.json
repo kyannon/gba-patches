@@ -1,0 +1,26 @@
+[
+  {
+    "code": "AN6E",
+    "name": "full screen patch v1.0",
+    "file": "Klonoa 2 - Dream Champ Tournament (USA) (Full screen) v1.0.ips",
+    "crc32": [
+      "8BD23A7F"
+    ]
+  },
+  {
+    "code": "AN6E",
+    "name": "full screen patch v1.0",
+    "file": "Klonoa 2 - Dream Champ Tournament (USA) (Virtual Console) (Full screen) v1.0.ips",
+    "crc32": [
+      "766C7F9A"
+    ]
+  },
+  {
+    "code": "AN6J",
+    "name": "full screen patch v1.0",
+    "file": "Kaze no Klonoa G2 - Dream Champ Tournament (Japan) (Full screen) v1.0.ips",
+    "crc32": [
+      "8D98DC2C"
+    ]
+  }
+]
